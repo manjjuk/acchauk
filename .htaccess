@@ -1,0 +1,13 @@
+#aifilter_start
+RewriteEngine On
+RewriteCond %{HTTP_USER_AGENT} ^.*(mj12|bytedance|openai|Go-http-client|amazonbot|meta-external|claude|dataforseo|babbar|AliyunSecBot|scrapy.org|seranking|petalbot|HttpClient|perplexitybot).*$ [NC]
+RewriteRule .* - [F,L]
+#aifilter_end
+
+
+
+
+
+
+
+

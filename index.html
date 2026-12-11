@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en-GB">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Accha ... Professional untangler </title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <!-- Cursive font -->
+    <link href="https://fonts.googleapis.com/css?family=Grand+Hotel" rel="stylesheet" type="text/css">
+
+    <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+    <ul>
+        <li>
+            <a href="">
+                🇬🇧 English (UK)
+            </a>
+        </li>
+    </ul>
+
+    <ul>
+        <li><a href="#"><i class="fa fa-facebook-square"></i> Facebook</a></li>
+        <li><a href="#"><i class="fa fa-twitter"></i> X</a></li>
+
+        <li>
+            <a href="javascript:void(0);" onclick="openMessage()">
+                <i class="fa fa-envelope-o"></i> Contact Me
+            </a>
+        </li>
+    </ul>
+</nav>
+
+<!-- MAIN -->
+<div class="main">
+
+    <div class="container">
+
+        <!-- CURSIVE TITLE -->
+        <div class="content">
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+
+        </div>
+        
+        <!-- MOTTO -->
+        <div class="content">
+            <h4 class="motto">
+                My mind is unlocked — someone, please send a locksmith for my body. <br> <br>
+                <strong>Professional untangler of complex systems.</strong> <br>
+                
+				<strong> Amateur tangler of limbs.</strong>
+            </h4>
+
+            <div class="subscribe">
+                <button type="button"
+                    class="btn btn-danger"
+                    onclick="openMessage()">
+                    Leave Me A Message
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Outlook: <a href="https://www.outlook.com">Outlook</a>.
+        Google: <a href="https://www.google.com">Google</a>.
+    </div>
+
+</div>
+
+<!-- MODAL -->
+<div id="messageModal" class="modal">
+
+    <div class="modal-box">
+
+        <span class="close-btn" onclick="closeMessage()">✕</span>
+
+        <h2 class="modal-title">Pop me a message ✉️</h2>
+
+        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="57060952-9862-4dce-ad68-c4226a765015">
+            <input type="text" name="name" placeholder="Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <textarea name="message" placeholder="Message" required rows="8"></textarea>
+
+            <!-- hCaptcha container -->
+            <div class="h-captcha" data-captcha="true"></div>
+
+            <button type="submit">Send</button>
+        </form>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+<!-- Web3Forms / hCaptcha script -->
+<script src="https://web3forms.com/client/script.js" async defer></script>
+
+<script>
+const form = document.getElementById('contact-form');
+
+form.addEventListener('submit', function(e) {
+    const captchaTextarea = form.querySelector('textarea[name="h-captcha-response"]');
+    const hCaptcha = captchaTextarea?.value;
+
+    if (!hCaptcha) {
+        e.preventDefault();
+        alert("Please complete the captcha");
+    }
+});
+</script>
+
+</body>
+</html>
